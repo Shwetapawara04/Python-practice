@@ -1,11 +1,15 @@
 def check_palindrome(text):
+    text = text.lower().replace(" ", "")
+
     if text == text[::-1]:
         return True
-    return False
+    else:
+        return False
 
-word = input("Enter a word: ")
 
-if check_palindrome(word.lower()):
-    print("Palindrome")
+value = input("Enter a word or number: ")
+
+if check_palindrome(value):
+    print("Yes! It is a Palindrome.")
 else:
-    print("Not a Palindrome")
+    print("No! It is not a Palindrome.")
