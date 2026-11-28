@@ -1,14 +1,19 @@
+def calculate_result(m1, m2, m3):
+    total = m1 + m2 + m3
+    percentage = total / 3
+    return total, percentage
+
+
 name = input("Enter student name: ")
 
-m1 = float(input("Enter marks in English: "))
-m2 = float(input("Enter marks in Maths: "))
-m3 = float(input("Enter marks in Science: "))
+m1 = float(input("Enter English marks: "))
+m2 = float(input("Enter Maths marks: "))
+m3 = float(input("Enter Science marks: "))
 
-total = m1 + m2 + m3
-percentage = total / 3
+total, percentage = calculate_result(m1, m2, m3)
 
-print("\nStudent Result")
-print("Name:", name)
+print("\n----- Student Result -----")
+print("Student Name:", name)
 print("Total Marks:", total, "/ 300")
 print("Percentage:", percentage, "%")
 
