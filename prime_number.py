@@ -1,11 +1,18 @@
-num = int(input("Enter a number: "))
+def check_prime(num):
 
-if num > 1:
+    if num <= 1:
+        return False
+
     for i in range(2, num):
         if num % i == 0:
-            print("Not Prime")
-            break
-    else:
-        print("Prime Number")
+            return False
+
+    return True
+
+
+n = int(input("Enter a number: "))
+
+if check_prime(n):
+    print("Prime Number")
 else:
-    print("Not Prime")
+    print("Not a Prime Number")
