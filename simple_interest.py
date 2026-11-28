@@ -1,14 +1,16 @@
+def calculate_interest(p, r, t):
+    return (p * r * t) / 100
+
+
 principal = float(input("Enter principal amount: "))
 rate = float(input("Enter rate of interest: "))
 time = float(input("Enter time in years: "))
 
-simple_interest = (principal * rate * time) / 100
+si = calculate_interest(principal, rate, time)
 
-total_amount = principal + simple_interest
-
-print("\nSimple Interest Calculator")
-print("Principal:", principal)
-print("Rate:", rate, "%")
+print("\n----- Interest Details -----")
+print("Principal Amount:", principal)
+print("Rate of Interest:", rate, "%")
 print("Time:", time, "years")
-print("Simple Interest:", simple_interest)
-print("Total Amount:", total_amount)
+print("Simple Interest:", si)
+print("Total Amount:", principal + si)
