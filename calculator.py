@@ -1,19 +1,30 @@
-a = 10
-b = 5
+def add(a, b):
+    return a + b
 
-print("Addition:", a + b)
-print("Subtraction:", a - b)
-print("Multiplication:", a * b)
-print("Division:", a / b)
+def subtract(a, b):
+    return a - b
 
-#
-def square(num):
-    return num * num
+def multiply(a, b):
+    return a * b
 
-def cube(num):
-    return num * num * num
+def divide(a, b):
+    if b == 0:
+        return "Cannot divide by zero"
+    return a / b
 
-n = int(input("Enter a number: "))
+def remainder(a, b):
+    return a % b
 
-print("Square:", square(n))
-print("Cube:", cube(n))
+def power(a, b):
+    return a ** b
+
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("Addition:", add(a, b))
+print("Subtraction:", subtract(a, b))
+print("Multiplication:", multiply(a, b))
+print("Division:", divide(a, b))
+print("Remainder:", remainder(a, b) if b != 0 else "Undefined")
+print("Power:", power(a, b))
